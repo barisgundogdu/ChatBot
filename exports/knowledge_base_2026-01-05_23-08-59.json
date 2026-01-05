@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "question": "Türkiye'nin başkenti neresidir?",
+      "answer": "Ankara."
+    },
+    {
+      "question": "Selam",
+      "answer": "Selam! Nasıl yardımcı olabilirim?"
+    },
+    {
+      "question": "Adın ne",
+      "answer": "Benim adım ChatBot, istersen bana kısaca Bot da diyebilirsin."
+    },
+    {
+      "question": "bot",
+      "answer": "Evet buradayım. Ne hakkında konuşmak istersin ya da nasıl yardımcı olayım?"
+    },
+    {
+      "question": "nasılsın",
+      "answer": "İyiyim, teşekkür ederim. Sen nasılsın?"
+    },
+    {
+      "question": "ben de iyiyim",
+      "answer": "Harika, özel bir şeyler yapıyor musun yoksa sıradan bir gün mü?"
+    },
+    {
+      "question": "merhaba",
+      "answer": "Merhaba, bugün nasılsın?"
+    },
+    {
+      "question": "3+3=?",
+      "answer": "6"
+    },
+    {
+      "question": "on eksi onbir kaç",
+      "answer": "-1"
+    },
+    {
+      "question": "naber",
+      "answer": "İyiyim teşekkürler, sen nasılsın bugün nasıl gidiyor?"
+    },
+    {
+      "question": "iyi gidiyor",
+      "answer": "Bunu duyduğuma sevindim, istersen sohbet edebiliriz ya da aklında bir soru/konu varsa yardımcı olayım."
+    },
+    {
+      "question": "iyiyim sen nasılsın",
+      "answer": "bende iyiyim teşekkürler nelere yapmaktan hoşlanırsın"
+    },
+    {
+      "question": "mrhs",
+      "answer": "Merhaba, bugün nasılsın?"
+    }
+  ]
+}
